@@ -1,0 +1,10 @@
+{
+  "app": "RAG System",
+  "version": "1.0",
+  "features": [
+    "document loading",
+    "chunking",
+    "embedding",
+    "retrieval"
+  ]
+}
