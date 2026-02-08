@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment secrets
+.env
+
+# Vector store data (regenerated via ingestion)
+rag-project/data/vectorstore/*.faiss
+rag-project/data/vectorstore/*.pkl
+
+# OS files
+nul
+Thumbs.db
+.DS_Store
